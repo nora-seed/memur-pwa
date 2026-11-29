@@ -1,7 +1,7 @@
 {
   "version": 1,
   "isSample": false,
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "announcements": [
     {
       "id": "csb-478532-izmirbb-zabita-p93",
@@ -803,6 +803,38 @@
         "usta",
         "iskur",
         "belediye"
+      ],
+      "sample": false
+    },
+    {
+      "id": "kk-hsk-vhki-7",
+      "institution": "Hakimler ve Savcılar Kurumu Başkanlığı",
+      "title": "Veri Hazırlama ve Kontrol İşletmeni (B Grubu Memur)",
+      "type": "kpss",
+      "city": "Ankara",
+      "quota": 7,
+      "education": "onlisans",
+      "departments": [
+        "Adalet",
+        "Bilgisayar",
+        "Büro Yönetimi"
+      ],
+      "scoreType": "P93",
+      "requiredScore": 70,
+      "lastCutoff": null,
+      "applicationStart": "2026-12-14",
+      "applicationEnd": "2026-12-18",
+      "examDate": "",
+      "resultDate": "",
+      "conditions": "2026 KPSS (B) Grubu ön lisans puan türü KPSSP93’ten en az 70 puan; 1 Ocak 1991 ve sonrası doğumlu (36 yaş); bilgisayar bölümleri, adalet yüksekokulu veya meslek yüksekokullarının adalet/adalet ön lisans programı vb. mezunu; güvenlik soruşturması ve arşiv araştırması olumlu; klavye (uygulama) sınavı ve sözlü sınava tabi.",
+      "description": "HSK bünyesine B grubu memur olarak toplam 8 kadro alınır: 7 Veri Hazırlama ve Kontrol İşletmeni (VHKİ) ve 1 İstatistikçi. Bu kayıt, P93 (önlisans) ile başvurulabilen VHKİ kadrolarını gösterir; İstatistikçi kadrosu yalnız lisans (P3) ile alındığı için bu filtreye girmez. VHKİ kadrolarına lisans, ön lisans ve lise mezunları başvurabilir, adaylar tek listede puan sırasına göre değerlendirilir (KPSS %40 + klavye sınavı %40 + sözlü %20); uygulama sınavı HSK binasında yapılır.",
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f",
+      "publishedAt": "2026-11-26",
+      "tags": [
+        "memur",
+        "vhki",
+        "hsk",
+        "kariyer kapısı"
       ],
       "sample": false
     }
